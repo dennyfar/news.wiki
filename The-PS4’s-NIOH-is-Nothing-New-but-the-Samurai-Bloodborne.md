@@ -1,6 +1,6 @@
 ![](http://images.pushsquare.com/news/2015/12/psx_2015_nioh_on_ps4_looks_like_someone_mashed_bloodborne_and_onimusha_together/attachment/0/original.jpg)
 
-Nioh is, [latest technology update](http://techupdat3.blogspot.com/), the latest PS4- the exclusive movement alteration from team Ninja, a studio behind the Ninja Gaiden and dead or alive series. It is releasing on the feb7. The diversion is pretty good. It will be explained to you shortly how it achieves the integrity in this article. Nonetheless, the game lovers were demanding yet a big-picture take out of a proceeded adult front. It is most probable that it turns to rubbish after some considerable opening missions, for all that, formed on how clever the fundamentals are, that seems unlikely.
+Nioh is, [latest technology update](http://www.techinexpert.com/), the latest PS4- the exclusive movement alteration from team Ninja, a studio behind the Ninja Gaiden and dead or alive series. It is releasing on the feb7. The diversion is pretty good. It will be explained to you shortly how it achieves the integrity in this article. Nonetheless, the game lovers were demanding yet a big-picture take out of a proceeded adult front. It is most probable that it turns to rubbish after some considerable opening missions, for all that, formed on how clever the fundamentals are, that seems unlikely.
 
 ### It is not a Dark Souls clone!
 
